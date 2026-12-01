@@ -27,5 +27,5 @@ Delphi 37.0 で `SYNC_LipSync.dproj` を開き、Win64 の Release をビルド�
 
 ## ライセンス
 
-[GNU General Public License v3.0](LICENSE) を参照してください。移植元と使用しているコンポーネントの情報は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) に記載しています。
+[GNU General Public License v3.0](LICENSE) を参照してください。移植元と使用しているコンポーネントの情報は [COMPONENT_NOTICES.md](COMPONENT_NOTICES.md) に記載しています。
 
